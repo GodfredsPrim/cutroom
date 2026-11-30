@@ -1,126 +1,123 @@
 ---
 name: Cutroom
-description: A graphite creator workspace with lime actions and lavender graphics.
+description: A cinematic teal editing studio with translucent glass and soft mint controls.
 colors:
-  lime: "#d5f970"
-  lime-hover: "#e0ff8b"
-  lavender: "#c8c2f4"
-  canvas: "#111215"
-  panel: "#1b1c21"
-  control: "#24252b"
-  ink: "#f4f4f5"
-  muted: "#a7a8b0"
-  line: "#34353b"
-  selected: "#30372a"
+  accent: "#d6fff3"
+  action: "#e7f6ef"
+  action-ink: "#163d36"
+  focus: "#bce8d8"
+  canvas: "#061d23"
+  ink: "#f6fbfa"
+  muted: "#b8cece"
+  line: "#ffffff24"
+  glass: "#ffffff08"
+  control: "#ffffff08"
+  selected: "#c4e4d51c"
 typography:
   display:
     fontFamily: "Archivo Variable, sans-serif"
-    fontSize: "clamp(48px, 4.4vw, 68px)"
-    fontWeight: 750
-    lineHeight: 1.01
+    fontSize: "clamp(45px, 4.7vw, 66px)"
+    fontWeight: 550
+    lineHeight: 1.04
     letterSpacing: "-0.04em"
   headline:
     fontFamily: "Archivo Variable, sans-serif"
-    fontSize: "31px"
-    fontWeight: 650
-    lineHeight: 1.05
-    letterSpacing: "-0.03em"
+    fontSize: "30px"
+    fontWeight: 500
+    lineHeight: 1.08
+    letterSpacing: "-0.04em"
   title:
     fontFamily: "Manrope Variable, sans-serif"
-    fontSize: "15px"
-    fontWeight: 650
+    fontSize: "14px"
+    fontWeight: 550
   body:
     fontFamily: "Manrope Variable, sans-serif"
-    fontSize: "14px"
-    lineHeight: 1.7
+    fontSize: "13px"
+    lineHeight: 1.8
   label:
     fontFamily: "Manrope Variable, sans-serif"
     fontSize: "12px"
-    fontWeight: 600
+    fontWeight: 500
   button:
     fontFamily: "Manrope Variable, sans-serif"
-    fontSize: "12px"
-    fontWeight: 750
+    fontSize: "11px"
+    fontWeight: 650
 rounded:
-  control: "10px"
-  graphic: "12px"
-  panel: "20px"
-  panel-mobile: "16px"
+  control: "16px"
+  media: "22px"
+  panel: "28px"
+  panel-mobile: "25px"
 spacing:
   compact: "9px"
   related: "12px"
   section: "20px"
-  panel: "24px"
+  panel: "22px"
 components:
   button-primary:
-    backgroundColor: "{colors.lime}"
-    textColor: "#1e2512"
+    backgroundColor: "{colors.action}"
+    textColor: "{colors.action-ink}"
     typography: "{typography.button}"
-    rounded: "{rounded.control}"
-    padding: "13px 22px"
+    rounded: "30px"
+    padding: "13px 19px"
   button-primary-hover:
-    backgroundColor: "{colors.lime-hover}"
+    backgroundColor: "#ffffff"
   button-primary-disabled:
-    backgroundColor: "#32382b"
-    textColor: "#8e9c73"
+    backgroundColor: "#dae9e3"
+    textColor: "#385a50"
   button-secondary:
-    backgroundColor: "#292d24"
-    textColor: "{colors.lime}"
-    rounded: "{rounded.control}"
+    backgroundColor: "#ffffff10"
+    textColor: "#d9f3e8"
+    rounded: "30px"
     padding: "13px 22px"
   pacing-option:
     backgroundColor: "{colors.control}"
     rounded: "{rounded.control}"
-    padding: "13px 12px"
+    padding: "14px 12px"
   pacing-option-selected:
     backgroundColor: "{colors.selected}"
   panel:
-    backgroundColor: "{colors.panel}"
+    backgroundColor: "{colors.glass}"
     rounded: "{rounded.panel}"
-    padding: "24px"
+    padding: "22px"
 ---
 
 # Design System: Cutroom
 
 ## Overview
 
-**Creative North Star: "Creator Programme"**
+**Creative North Star: "Cinematic Glass Studio"**
 
-Cutroom pairs graphite working surfaces with lime actions and lavender graphic accents. Rounded panels and controls make the workspace approachable; heavy, tightly tracked Archivo headlines supply the expressive voice.
+Cutroom uses a cinematic dark teal environment with translucent glass panels, pale mint actions, and restrained white typography. The user-supplied local screenshot is the primary visual authority for this revision. Soft edges, fine luminous borders, and low-saturation media replace the previous campaign-like graphics.
 
-Manrope carries functional text. Tilted typographic posters add energy to the empty upload state, while real footage replaces the decoration during editing. This record describes the effective cascade of `src/style.css`, `src/studio.css`, and `src/motion.css` in that order, with fonts imported in `src/main.jsx`.
+Archivo Variable supplies the lighter, tightly tracked display voice; Manrope Variable carries functional text. The final cascade is `src/style.css`, `src/studio.css`, `src/motion.css`, then `src/cinematic.css`. A licensed sample portrait supplies atmosphere until actual footage takes its place; it is labeled as a sample, not customer work.
 
 **Key Characteristics:**
 
-- Graphite panels with quiet structural borders.
-- Lime actions, selection, and progress.
-- Lavender graphic accents and layered typography.
-- Archivo display paired with Manrope controls.
+- Dark teal environment and translucent glass regions.
+- Pale mint pill actions and luminous fine borders.
+- Muted portrait media with real footage replacement.
+- Self-hosted Archivo display and Manrope interface.
 
 ## Colors
 
-A bright action color and soft graphic accent sit against layered graphite neutrals. Frontmatter values are normative.
+The palette is dark teal with pale mint emphasis. Frontmatter owns normative values.
 
 ### Primary
 
-- **Action Lime** (`lime`): primary actions, selected radio indicators, current workflow steps, links, and highlighted display text. The legacy CSS variable name `--blue` now resolves to this lime.
-- **Hover Lime** (`lime-hover`): primary action hover.
-- **Selection Graphite-green** (`selected`): selected pacing rows and success feedback.
-
-### Secondary
-
-- **Graphic Lavender** (`lavender`): typographic posters, the tilted introductory note, and a settings icon. It supplies personality rather than competing with action lime.
+- **Soft Mint** (`accent`): links and interface accents; the legacy `--blue` variable now resolves to mint.
+- **Frosted Mint** (`action`): pill action fill, paired with **Deep Green Ink** (`action-ink`). Hover moves to white.
+- **Focus Mint** (`focus`): keyboard outlines and timeline playhead.
+- **Selected Glass** (`selected`): pacing selection wash.
 
 ### Neutral
 
-- **Deep Graphite** (`canvas`): page background.
-- **Panel Graphite** (`panel`): preview and settings containers.
-- **Control Graphite** (`control`): unselected option rows.
-- **Soft White** (`ink`): principal interface text.
-- **Cool Gray** (`muted`): supporting metadata.
-- **Structural Graphite** (`line`): recurring panel borders.
+- **Deep Teal** (`canvas`): page environment.
+- **Soft White** (`ink`): principal text.
+- **Mist Gray** (`muted`): supporting text.
+- **Luminous Rule** (`line`): repeated glass boundaries.
+- **Clear Glass** (`glass`, `control`): low-opacity surface fills.
 
-**The Action Lime Rule.** Use lime for primary actions, selected controls, and current progress; retain labels and shapes alongside color.
+**The Soft Mint Rule.** Use pale mint for actions, focus, playhead, and current progress, supported by labels and control shapes.
 
 ## Typography
 
@@ -128,89 +125,69 @@ A bright action color and soft graphic accent sit against layered graphite neutr
 
 **Body Font:** Manrope Variable, sans-serif fallback.
 
-Both families are self-hosted through Fontsource package imports. There is no distinct mono role.
+Both are self-hosted through Fontsource imports. Display is tightly tracked and uses the frontmatter role, becoming (69px) on wide screens and (48px) on mobile. Upload headline uses a lighter (500) weight and becomes (27px) at compact desktop, (30px) below (900px), then (25px) on mobile. Section headings use the title role and reduce to (13px) on mobile. Labels use medium weight rather than the former heavy campaign setting.
 
-### Hierarchy
-
-- **Display:** the display token; mobile uses (51px). The brand also uses Archivo.
-- **Headline:** the headline token; upload headline reduces to (27px) below (1100px) and (25px) below (700px).
-- **Title:** Manrope section headings, reducing to (14px) on mobile.
-- **Body:** introductory supporting copy; mobile uses (12px) with line height (1.8).
-- **Label:** field names and option titles. Primary actions use the heavier button token.
-
-Poster typography is a graphic treatment, with exaggerated weight and tight line height; its small decorative caption is not a general reading-text role.
-
-**The Two Voices Rule.** Use Archivo for expressive display text and Manrope for functional interface text.
+**The Two Voices Rule.** Use Archivo for display and Manrope for functional text; preserve the lighter cinematic weights.
 
 ## Layout
 
-The main container is centered at a maximum width of (1500px), with (4%) horizontal padding on desktop and (5%) on mobile. The desktop header is (84px) tall; mobile is (72px). A flexible media panel sits beside a (340px) settings panel with a panel-scale gap. At (1100px) and below, settings narrow to (310px), the gap becomes (18px), and panels use section-scale padding. At (700px) and below, panels stack and retain an (18px) gap.
+The main container is centered at (1430px) maximum with (5%) gutters. Desktop header height is (80px), mobile (70px). The flexible media column sits beside (330px) settings with a (22px) gap. At (1100px), settings narrow to (300px), gap becomes (18px), and panels use (20px) padding. At (700px), panels stack with a (17px) gap; media padding is (16px), settings (23px).
 
-Media frames use (355px) height, growing to (380px) at (1500px) and above. Mobile video uses (280px). Empty upload artwork is an internal two-column composition, with a minimum mobile height of (330px). The collage is hidden between the (900px) and mobile breakpoints, restored in compact form on mobile, and hidden again at (360px) and below. The introductory note is already hidden by the inherited (950px) breakpoint.
-
-Spacing follows functional groups rather than a strict modular grid. Panel spacing, related-item gaps, and compact option spacing are recurring values in the frontmatter.
+The upload/preview frame is (385px) tall, growing to (410px) at (1500px) and above. Mobile uses (320px). Empty upload is split between portrait and controls at (1.2fr 1fr), becoming equal columns at compact desktop. Below (900px), the portrait sits behind centered controls at reduced opacity. Mobile restores equal portrait/control columns. At (370px), columns shift to (.85fr 1.15fr). The introductory note is hidden by the inherited (950px) rule.
 
 ## Elevation & Depth
 
-Working surfaces are flat, separated by a subtle one-pixel border and graphite tonal steps. The poster collage alone uses soft shadows: cards use `0 12px 24px #00000030`; the circular film token uses `0 8px 16px #0002`. Tilted graphic planes overlap; form controls remain aligned and unrotated.
+The page uses a blurred portrait backdrop with dark teal gradients. Working surfaces use luminous one-pixel borders and translucent fills: media panel blur is (26px), settings (30px), header (24px). The settings fill is a subtle transparent gradient. Primary actions have no shadow. Reduced-transparency preference replaces shell glass with solid dark teal and disables its backdrop blur.
 
-**The Working Surface Rule.** Keep working panels flat; reserve soft shadow and rotation for graphic collage elements.
+**The Glass Boundary Rule.** Separate working regions with translucent fill, fine luminous borders, and backdrop blur rather than hard shadows.
 
 ## Shapes
 
-Panels use the panel radius, reduced to the mobile panel radius on small screens. Buttons, option rows, and feedback surfaces share the control radius. Graphic cards and icon tiles use the graphic radius. The preview clips to a rounded frame (14px); the upload target uses (15px). Radio indicators and workflow counters remain circular; the captions switch retains a capsule track.
+Panels use the panel radius, reducing to the mobile panel radius. Upload and preview use the media radius. Pacing rows use the control radius; primary and secondary actions are pills (30px). Status and icon indicators remain circular. Preview labels and sample tags are capsules. Timeline uses (15px) outer and (7px) clip radii.
 
 ## Components
 
 ### Buttons
 
-Primary actions are lime with dark green text, heavy Manrope labels, and rounded corners. Their desktop padding is the frontmatter value and minimum height is (45px). Hover lightens the fill over (180ms); pressing scales to (.975) over (160ms) with `cubic-bezier(.23,1,.32,1)`. Disabled primary actions use a muted green fill, text, and border rather than overall opacity.
-
-Secondary downloads use a dark green surface, lime text, and a muted green border. Text actions are borderless lime. Keyboard focus on buttons and links uses a lime (3px) outline with (5px) offset.
+Pale mint pill actions use deep green text, medium-heavy Manrope, and the frontmatter padding. Minimum height is (44px), reducing to (42px) on mobile. Hover turns white; press scales to (.975). Disabled actions use muted mint and green ink. Secondary downloads are transparent white with a luminous border. Text actions use soft mint. Keyboard focus is a mint (3px) outline with (5px) offset.
 
 ### Cards / Containers
 
-Media and settings panels share graphite fill, subtle border, panel radius, and panel padding. The upload target has a dashed border and lighter graphite interior. Dragging shifts it toward green and applies the action accent to the border. Graphic collage cards are separate from these functional containers.
+Media and settings regions are glass with thin luminous boundaries and rounded corners. The upload frame contains graded portrait media beside a dark teal gradient control area. Dragging adds a mint outline and shifts the background toward green. The introductory note is an unrotated glass panel with its former settling animation disabled.
 
 ### Inputs / Fields
 
-Pacing options are full-width rounded rows with title, description, and a circular radio indicator. Selection uses green-tinted fill and border plus the lime radio. Mobile padding increases vertically to (16px). The captions switch uses a gray track, lime checked track, and moving circular thumb. The underlying file picker is native and opened by the upload button.
-
-Pacing focus uses a lime outline matching the other keyboard states.
+Pacing rows use clear glass, light text, and mint selection boundaries. Radio rings turn mint. Mobile padding is (16px 13px). The captions switch uses a pale mint checked track and dark green thumb. Native file selection opens from the visible upload action. The hosted-preview state disables upload and displays an explanatory glass notice.
 
 ### Navigation
 
-Compact Manrope navigation uses muted text, a lime current-page underline, and lime link hover. A pill-shaped local-status badge carries a lime dot on desktop. On mobile the current-page label and local badge are hidden while the repository link remains.
+Dark translucent navigation uses pale text. The current page is a soft glass pill rather than an underline. The local-state badge has a fine border and blur. Mobile retains the repository link while hiding the current-page label and local badge.
 
-### Preview and Workflow
+### Media and Timeline
 
-The same rounded video frame presents original and edited footage with `object-fit: contain`. A lime overlay tag identifies the current version. Three stable workflow positions use numbered circles; completed upload uses a check. Progress, success, and errors include text and inline SVG icons. Error feedback is muted rose with light rose text. The spinner turns over (1.4s) linearly; reduced-motion preference disables transitions and animation.
+The sample portrait is cropped with `object-fit: cover`, desaturated, contrast-adjusted, and blended into teal. It is illustrative sample content, identified by a visible tag. Attribution lives in `public/images/ATTRIBUTION.md`: Warren Wong via Unsplash, photograph `mEZ3PoFGs_k`. The portrait also supplies the blurred background. It is not AI-generated.
 
-### Timeline
-
-A graphite inset timeline beneath the preview uses a fine tick ruler, rounded clip bar, and lime playhead. The empty bar is dashed; loaded footage changes it to lavender with a solid border. Tabular time values show current position and duration from the video metadata. A native range input spans the track and seeks the real video in (0.05s) increments; the playhead follows playback time. This is a preview scrubber, not a multi-track editing control. The timeline uses (16px) padding and a (67px) track, reducing to (12px) padding and a (59px) track on mobile. Keyboard focus outlines the track in lime.
+Real footage replaces this sample composition and uses `object-fit: contain`. A glass version tag distinguishes original and edited video. The inset timeline uses a dashed empty clip, solid green loaded clip, fine ruler, and mint playhead. A native range input seeks real video in (0.05s) steps, reading duration and current position from the video. It is a preview scrubber, not a multi-track editor.
 
 ### Motion
 
-Motion is an explicit part of this creator workspace. The title reveals with a clipped upward entrance over (600ms); preview and result reveals last (320ms) and (350ms). Main workspace and settings entrances last (650ms) and (800ms). These state and entrance motions share `cubic-bezier(.23,1,.32,1)`.
+The display reveals over (600ms); media and settings entrances last (650ms) and (800ms). Video and success reveals last (320ms) and (350ms), sharing `cubic-bezier(.23,1,.32,1)`. Primary interactions retain (180ms) state and (160ms) press transitions. Fine-pointer hover moves icons and raises pacing rows by (1px). The local dot pulses over (3s).
 
-Decorative poster cards float in (7s) and (6s) loops; the circular token floats over (5s). The local-status dot pulses over (3s). Dragging quiets the collage through scale and opacity while the upload icon bounces. Processing shows an indeterminate lime sweep over (1.6s); this sweep communicates activity, not a measured completion percentage.
-
-Fine-pointer hover shifts action icons, raises pacing rows by (1px), and rotates supporting icons. Reduced-motion preference disables all animation and transitions, including pseudo-elements, and removes press and row-hover transforms.
+Processing uses a (1.4s) rotating SVG and an indeterminate mint sweep over (1.6s). The former poster/token float animations have no matching elements in the cinematic build and are not part of this system. Reduced-motion preference disables animation and transitions, including pseudo-elements, and removes press and row-hover transforms.
 
 ## Do's and Don'ts
 
 ### Do:
 
-- **Do** use lime consistently for actionable and selected states.
-- **Do** preserve visible keyboard focus and non-color state labels.
-- **Do** keep footage contained without cropping its proportions.
-- **Do** distinguish expressive Archivo from functional Manrope.
-- **Do** retain rounded panels, circular radio indicators, and switch silhouettes.
+- **Do** keep the dark teal and pale mint contrast consistent.
+- **Do** retain visible focus and non-color state labels.
+- **Do** preserve real footage proportions in preview.
+- **Do** identify illustrative media as sample content.
+- **Do** respect reduced-motion and reduced-transparency preferences.
 
 ### Don't:
 
-- **Don't** inherit the superseded white-and-blue styling from the base stylesheet.
-- **Don't** turn tiny decorative captions or metadata into a minimum type standard.
-- **Don't** add collage shadows or rotation to ordinary form controls.
-- **Don't** make the current page composition mandatory for every future surface.
+- **Don't** inherit superseded bright blue, lime, lavender, or white campaign styles.
+- **Don't** treat small metadata sizes as a general legibility standard.
+- **Don't** present the portrait as customer footage or AI-generated artwork.
+- **Don't** interpret the activity sweep as measured completion progress.
