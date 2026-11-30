@@ -1,55 +1,44 @@
-# Local video editing workspace
+# Cutroom
 
-Free local workflow: Kdenlive for timeline editing, FFmpeg for processing,
-Auto-Editor for silence removal, and faster-whisper for captions.
+A self-hostable video editing workspace. Upload talking-head footage, remove pauses, balance audio, optionally generate SRT captions, then preview and download the MP4. React + Python, with no required paid AI API.
 
-## Folders
+## Run locally
 
-- `media/`: original footage; preserve originals.
-- `projects/`: editable project files.
-- `exports/`: rendered deliverables.
-- `captions/`: SRT subtitle files.
-- `tools/`: local helper executables.
-
-## Captions
-
-From this folder in PowerShell:
+Requires Node.js 22+, Python 3.12, FFmpeg and Auto-Editor.
 
 ```powershell
-.venv/Scripts/python.exe scripts/transcribe_local.py media/clip.mp4
+python -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements.txt
+npm ci
+npm run build
+.venv/Scripts/python.exe -m uvicorn backend.app:app --host 127.0.0.1 --port 8000
 ```
 
-The first run downloads the free `base` Whisper model. Processing runs locally
-on CPU with int8 precision and four threads. Use `--model small` for a larger
-model, or `--language en` when you know the language. No API key is required.
-Review names, punctuation, and caption timing before delivery.
+Open http://127.0.0.1:8000. For frontend development, run `npm run dev` in a second terminal and open http://127.0.0.1:5173.
 
-## Automatic rough cuts
+On Linux/macOS use `.venv/bin/python` instead of `.venv/Scripts/python.exe`.
 
-```powershell
-./tools/auto-editor.exe media/clip.mp4 --output exports/rough-cut.mp4
-```
+Install FFmpeg from https://ffmpeg.org/download.html and Auto-Editor from https://auto-editor.com/installing . Put Auto-Editor on PATH, set `AUTO_EDITOR_PATH` to its executable, or on Windows place it at `tools/auto-editor.exe`.
 
-Silence removal is a rough-cut aid; review pauses and pacing before final export.
+## Current capabilities
 
-## Editing and rendering
+- MP4, MOV, MKV and WebM uploads up to 500 MB.
+- Natural, tight or original pacing.
+- H.264/AAC export and audio loudness normalization.
+- Optional local Whisper SRT subtitles, generated against the edited video.
+- Live job status, video preview, downloads and retry after failure.
+- One processing worker and at most three active uploads/jobs.
 
-Open Kdenlive from the Start menu. Use proxy clips if high-resolution footage
-plays slowly. FFmpeg and FFprobe are available in a fresh terminal after install.
+First caption use downloads the free `base` Whisper model. Captions are separate SRT files, not burned-in or word-animated captions. Review generated text. No automatic highlight selection, face tracking or vertical reframing is implemented yet. Videos without audible speech may not suit pause removal.
 
-Installed Codex skills: `remotion-best-practices`, `remotion-captions`,
-`remotion-render`. They become available on the next turn. Remotion runtime
-dependencies are installed per project when needed. Its free license covers
-individuals and companies of up to three people; see current license terms.
+## Local-first release
 
-Previously installed `speech` and `transcribe` skills use paid OpenAI APIs.
-For free captions, use the local command above instead.
+This is a single-user local MVP, not a public multi-tenant deployment. Keep the server bound to localhost. Public operation still requires authentication, upload validation/duration and resolution limits, resource isolation, per-user ownership, cancellation, retention/deletion, monitoring and a durable queue. Job IDs are not an authorization mechanism.
 
-## Sources
+Uploads and results persist in `data/`, excluded from Git. Processing has a one-hour timeout per stage; restarting interrupts queued jobs. Completed jobs remain accessible by their ID. Refreshing the UI starts a new editing session.
 
-- https://kdenlive.org/
-- https://ffmpeg.org/download.html
-- https://github.com/WyattBlue/auto-editor
-- https://github.com/SYSTRAN/faster-whisper
-- https://github.com/remotion-dev/skills
-- https://www.remotion.dev/pricing
+## Open source
+
+Application source is MIT licensed. Third-party tools, codecs, models and fonts keep their own licenses; the application license does not relicense them. Remotion runtime is not a dependency of this release. No footage, executable tools, API keys or local Python environment is committed.
+
+See [WORKSPACE.md](WORKSPACE.md) for the original editing workstation setup.
