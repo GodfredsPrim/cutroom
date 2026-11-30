@@ -3,6 +3,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import threading
 import uuid
 from concurrent.futures import ThreadPoolExecutor
@@ -47,7 +48,7 @@ def process(job_id, source, pacing, captions):
         run([FFMPEG, '-y', '-i', str(rough), '-map', '0:v:0', '-map', '0:a:0?', '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2', '-c:v', 'libx264', '-preset', 'fast', '-crf', '21', '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-c:a', 'aac', '-movflags', '+faststart', str(folder / 'edited.mp4')], folder)
         if captions:
             update(job_id, stage='Generating captions (first use downloads a free model)')
-            run([str(ROOT / '.venv' / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')), str(ROOT / 'scripts/transcribe_local.py'), str(folder / 'edited.mp4'), '--output', str(folder / 'captions.srt')], folder)
+            run([sys.executable, str(ROOT / 'scripts/transcribe_local.py'), str(folder / 'edited.mp4'), '--output', str(folder / 'captions.srt')], folder)
         update(job_id, status='complete', stage='Ready to review', video=f'/api/jobs/{job_id}/video', captions=f'/api/jobs/{job_id}/captions' if captions else None)
     except Exception as error:
         update(job_id, status='failed', stage='Edit stopped', error=str(error) if isinstance(error, RuntimeError) else 'The edit could not finish. Check disk space and tool installation, then try again.')
