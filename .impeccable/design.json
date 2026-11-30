@@ -1,161 +1,147 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T17:31:50.461240+00:00",
+  "generatedAt": "2026-11-30T16:19:23.327071+00:00",
   "title": "Design System: Cutroom",
   "extensions": {
     "colorMeta": {
-      "accent": {
+      "lime": {
         "role": "primary",
-        "displayName": "Accent",
+        "displayName": "Action Lime",
         "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
+          "oklch(15% 0.036 130)",
+          "oklch(25% 0.09 130)",
+          "oklch(35% 0.144 130)",
+          "oklch(45% 0.18 130)",
+          "oklch(55% 0.18 130)",
+          "oklch(70% 0.162 130)",
+          "oklch(85% 0.108 130)",
+          "oklch(95% 0.036 130)"
         ]
       },
-      "action": {
+      "lime-hover": {
         "role": "primary",
-        "displayName": "Action",
+        "displayName": "Hover Lime",
         "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
+          "oklch(15% 0.032 130)",
+          "oklch(25% 0.08 130)",
+          "oklch(35% 0.128 130)",
+          "oklch(45% 0.16 130)",
+          "oklch(55% 0.16 130)",
+          "oklch(70% 0.144 130)",
+          "oklch(85% 0.096 130)",
+          "oklch(95% 0.032 130)"
         ]
       },
-      "action-ink": {
-        "role": "neutral",
-        "displayName": "Action Ink",
+      "lavender": {
+        "role": "secondary",
+        "displayName": "Graphic Lavender",
         "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
-        ]
-      },
-      "focus": {
-        "role": "primary",
-        "displayName": "Focus",
-        "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
+          "oklch(15% 0.02 290)",
+          "oklch(25% 0.05 290)",
+          "oklch(35% 0.08 290)",
+          "oklch(45% 0.1 290)",
+          "oklch(55% 0.1 290)",
+          "oklch(70% 0.09 290)",
+          "oklch(85% 0.06 290)",
+          "oklch(95% 0.02 290)"
         ]
       },
       "canvas": {
         "role": "neutral",
-        "displayName": "Canvas",
+        "displayName": "Deep Graphite",
         "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
+          "oklch(15% 0.003 270)",
+          "oklch(25% 0.007 270)",
+          "oklch(35% 0.012 270)",
+          "oklch(45% 0.015 270)",
+          "oklch(55% 0.015 270)",
+          "oklch(70% 0.013 270)",
+          "oklch(85% 0.009 270)",
+          "oklch(95% 0.003 270)"
         ]
       },
-      "ink": {
+      "panel": {
         "role": "neutral",
-        "displayName": "Ink",
+        "displayName": "Panel Graphite",
         "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
-        ]
-      },
-      "muted": {
-        "role": "neutral",
-        "displayName": "Muted",
-        "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
-        ]
-      },
-      "line": {
-        "role": "neutral",
-        "displayName": "Line",
-        "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
-        ]
-      },
-      "glass": {
-        "role": "neutral",
-        "displayName": "Glass",
-        "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
+          "oklch(15% 0.003 270)",
+          "oklch(25% 0.007 270)",
+          "oklch(35% 0.012 270)",
+          "oklch(45% 0.015 270)",
+          "oklch(55% 0.015 270)",
+          "oklch(70% 0.013 270)",
+          "oklch(85% 0.009 270)",
+          "oklch(95% 0.003 270)"
         ]
       },
       "control": {
         "role": "neutral",
-        "displayName": "Control",
+        "displayName": "Control Graphite",
         "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
+          "oklch(15% 0.003 270)",
+          "oklch(25% 0.007 270)",
+          "oklch(35% 0.012 270)",
+          "oklch(45% 0.015 270)",
+          "oklch(55% 0.015 270)",
+          "oklch(70% 0.013 270)",
+          "oklch(85% 0.009 270)",
+          "oklch(95% 0.003 270)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Soft White",
+        "tonalRamp": [
+          "oklch(15% 0.002 270)",
+          "oklch(25% 0.004 270)",
+          "oklch(35% 0.006 270)",
+          "oklch(45% 0.008 270)",
+          "oklch(55% 0.008 270)",
+          "oklch(70% 0.007 270)",
+          "oklch(85% 0.005 270)",
+          "oklch(95% 0.002 270)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Cool Gray",
+        "tonalRamp": [
+          "oklch(15% 0.004 270)",
+          "oklch(25% 0.01 270)",
+          "oklch(35% 0.016 270)",
+          "oklch(45% 0.02 270)",
+          "oklch(55% 0.02 270)",
+          "oklch(70% 0.018 270)",
+          "oklch(85% 0.012 270)",
+          "oklch(95% 0.004 270)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Structural Graphite",
+        "tonalRamp": [
+          "oklch(15% 0.003 270)",
+          "oklch(25% 0.007 270)",
+          "oklch(35% 0.012 270)",
+          "oklch(45% 0.015 270)",
+          "oklch(55% 0.015 270)",
+          "oklch(70% 0.013 270)",
+          "oklch(85% 0.009 270)",
+          "oklch(95% 0.003 270)"
         ]
       },
       "selected": {
         "role": "primary",
-        "displayName": "Selected",
+        "displayName": "Selection Graphite-green",
         "tonalRamp": [
-          "oklch(15% 0.02 175)",
-          "oklch(25% 0.04 175)",
-          "oklch(35% 0.06 175)",
-          "oklch(45% 0.07 175)",
-          "oklch(55% 0.08 175)",
-          "oklch(70% 0.07 175)",
-          "oklch(85% 0.04 175)",
-          "oklch(95% 0.015 175)"
+          "oklch(15% 0.008 130)",
+          "oklch(25% 0.02 130)",
+          "oklch(35% 0.032 130)",
+          "oklch(45% 0.04 130)",
+          "oklch(55% 0.04 130)",
+          "oklch(70% 0.036 130)",
+          "oklch(85% 0.024 130)",
+          "oklch(95% 0.008 130)"
         ]
       }
     },
@@ -185,7 +171,18 @@
         "purpose": "Primary actions."
       }
     },
-    "shadows": [],
+    "shadows": [
+      {
+        "name": "poster",
+        "value": "0 12px 24px #00000030",
+        "purpose": "Graphic collage cards only."
+      },
+      {
+        "name": "film-token",
+        "value": "0 8px 16px #0002",
+        "purpose": "Circular graphic token only."
+      }
+    ],
     "motion": [
       {
         "name": "state",
@@ -233,6 +230,21 @@
         "purpose": "Success opacity and vertical reveal."
       },
       {
+        "name": "poster-back-float",
+        "value": "7s ease-in-out infinite",
+        "purpose": "Decorative rear poster."
+      },
+      {
+        "name": "poster-front-float",
+        "value": "6s ease-in-out infinite",
+        "purpose": "Decorative front poster."
+      },
+      {
+        "name": "token-float",
+        "value": "5s ease-in-out infinite",
+        "purpose": "Decorative film token."
+      },
+      {
         "name": "workspace-pulse",
         "value": "3s ease-in-out infinite",
         "purpose": "Local status dot."
@@ -258,11 +270,11 @@
         "value": "1100px"
       },
       {
-        "name": "inherited-note",
+        "name": "inherited-header",
         "value": "950px"
       },
       {
-        "name": "background-portrait",
+        "name": "compact-upload",
         "value": "900px"
       },
       {
@@ -271,7 +283,7 @@
       },
       {
         "name": "narrow-mobile",
-        "value": "370px"
+        "value": "360px"
       }
     ]
   },
@@ -280,97 +292,97 @@
       "name": "Primary action",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Primary action from the cinematic cascade.",
+      "description": "Lime action with press feedback.",
       "html": "<button class=\"ds-primary\">Upload a video</button>",
-      "css": ".ds-primary{font-family:\"Manrope Variable\",sans-serif;background:#e7f6ef;color:#163d36;border:0;border-radius:30px;padding:13px 19px;min-height:44px;font-size:11px;font-weight:650;cursor:pointer;transition:background 180ms,transform 160ms cubic-bezier(.23,1,.32,1)}.ds-primary:hover{background:white}.ds-primary:active{transform:scale(.975)}.ds-primary:focus-visible{outline:3px solid #bce8d8;outline-offset:5px}.ds-primary:disabled{background:#dae9e3;color:#385a50;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-primary{transition:none}.ds-primary:active{transform:none}}"
+      "css": ".ds-primary{font-family:'Manrope Variable',sans-serif;font-size:12px;background:var(--blue,#d5f970);color:#1e2512;font-weight:750;border:0;border-radius:10px;padding:13px 22px;min-height:45px;cursor:pointer;transition:background 180ms,transform 160ms cubic-bezier(.23,1,.32,1)}.ds-primary:hover{background:#e0ff8b}.ds-primary:active{transform:scale(.975)}.ds-primary:focus-visible{outline:3px solid var(--blue,#d5f970);outline-offset:5px}.ds-primary:disabled{background:#32382b;color:#8e9c73;border:1px solid #424b36;cursor:not-allowed}"
     },
     {
       "name": "Secondary download",
       "kind": "button",
       "refersTo": "button-secondary",
-      "description": "Secondary download from the cinematic cascade.",
+      "description": "Quiet supporting action.",
       "html": "<button class=\"ds-secondary\">Download captions</button>",
-      "css": ".ds-secondary{font-family:\"Manrope Variable\",sans-serif;background:#ffffff10;color:#d9f3e8;border:1px solid #ffffff32;border-radius:30px;padding:13px 22px;font-size:12px;cursor:pointer}.ds-secondary:focus-visible{outline:3px solid #bce8d8;outline-offset:5px}"
-    },
-    {
-      "name": "Glass panel",
-      "kind": "card",
-      "refersTo": "panel",
-      "description": "Glass panel from the cinematic cascade.",
-      "html": "<section class=\"ds-panel\"><h2>Make it yours</h2><p>Choose the pace for your edit.</p></section>",
-      "css": ".ds-panel{font-family:\"Manrope Variable\",sans-serif;background:#ffffff08;color:#f6fbfa;border:1px solid #ffffff26;backdrop-filter:blur(26px);border-radius:28px;padding:22px}.ds-panel h2{font-size:14px;font-weight:550;margin:0 0 19px}.ds-panel p{font-size:11px;color:#b8cece;line-height:1.7}@media(prefers-reduced-transparency:reduce){.ds-panel{background:#173238;backdrop-filter:none}}"
+      "css": ".ds-secondary{font-family:'Manrope Variable',sans-serif;font-size:12px;background:#292d24;color:var(--blue,#d5f970);border:1px solid #57633e;border-radius:10px;padding:13px 22px;min-height:44px;cursor:pointer}.ds-secondary:focus-visible{outline:3px solid var(--blue,#d5f970);outline-offset:5px}"
     },
     {
       "name": "Pacing option",
       "kind": "input",
       "refersTo": "pacing-option",
-      "description": "Pacing option from the cinematic cascade.",
+      "description": "Full-row native radio option.",
       "html": "<label class=\"ds-preset\"><input type=\"radio\" name=\"ds-pace\" checked><span><strong>Natural</strong><small>Trim pauses. Keep a little breathing room.</small></span></label>",
-      "css": ".ds-preset{font-family:\"Manrope Variable\",sans-serif;display:flex;gap:10px;padding:14px 12px;background:#ffffff08;border:1px solid #ffffff20;border-radius:16px;color:#f1f9f4;cursor:pointer;transition:background 180ms,border-color 180ms}.ds-preset:has(input:checked){background:#c4e4d51c;border-color:#b7dfce77}.ds-preset input{accent-color:#c9eee0}.ds-preset strong{font-size:12px;font-weight:500}.ds-preset small{display:block;font-size:10px;color:#b6cdca;line-height:1.6;margin-top:6px}.ds-preset:focus-within{outline:2px solid #bce8d8;outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-preset{transition:none}}"
+      "css": ".ds-preset{font-family:'Manrope Variable',sans-serif;font-size:12px;display:flex;gap:10px;padding:13px 12px;background:#24252b;color:#f1f1f3;border:1px solid #3c3e47;border-radius:10px;cursor:pointer;transition:background 160ms,border-color 160ms}.ds-preset:has(input:checked){background:#30372a;border-color:#a7c85c}.ds-preset input{accent-color:var(--blue,#d5f970)}.ds-preset strong{display:block;font-weight:600}.ds-preset small{display:block;margin-top:6px;color:#b1b2bd;font-size:10px}.ds-preset:focus-within{outline:2px solid #d5f970;outline-offset:3px}"
+    },
+    {
+      "name": "Workspace panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat graphite working region.",
+      "html": "<section class=\"ds-panel\"><h2>Make it yours</h2><p>Choose the pace for your edit.</p></section>",
+      "css": ".ds-panel{font-family:'Manrope Variable',sans-serif;font-size:12px;padding:24px;background:#1b1c21;color:#f4f4f5;border:1px solid var(--line,#34353b);border-radius:20px}.ds-panel h2{font-size:15px;font-weight:650;margin:0 0 22px}.ds-panel p{font-size:11px;color:#a9abb7;line-height:1.5}"
     },
     {
       "name": "Editor navigation",
       "kind": "nav",
       "refersTo": "panel",
-      "description": "Editor navigation from the cinematic cascade.",
+      "description": "Active underline and muted external link.",
       "html": "<nav class=\"ds-nav\"><span>Create an edit</span><a href=\"#repository\">GitHub</a></nav>",
-      "css": ".ds-nav{font-family:\"Manrope Variable\",sans-serif;display:flex;align-items:center;gap:35px;background:#10282b70;backdrop-filter:blur(24px);padding:16px;color:#f6fbfa;font-size:12px}.ds-nav span{background:#ffffff12;border-radius:30px;padding:10px 17px}.ds-nav a{color:#bcd1d2;text-decoration:none}.ds-nav a:hover{color:#effff7}.ds-nav a:focus-visible{outline:3px solid #bce8d8;outline-offset:5px}"
+      "css": ".ds-nav{font-family:'Manrope Variable',sans-serif;font-size:12px;display:flex;align-items:center;gap:35px;height:60px;background:#18191d;color:#f4f4f5;padding:0 18px;font-size:13px;font-weight:550}.ds-nav span{display:flex;align-items:center;height:100%;border-bottom:3px solid var(--blue,#d5f970)}.ds-nav a{color:#b5b5bd;text-decoration:none}.ds-nav a:hover{color:var(--blue,#d5f970)}.ds-nav a:focus-visible{outline:3px solid var(--blue,#d5f970);outline-offset:5px}"
     },
     {
       "name": "Preview tag",
       "kind": "chip",
       "refersTo": "panel",
-      "description": "Preview tag from the cinematic cascade.",
+      "description": "Version label over real footage.",
       "html": "<span class=\"ds-tag\">Edited video</span>",
-      "css": ".ds-tag{font-family:\"Manrope Variable\",sans-serif;display:inline-block;background:#102e3480;backdrop-filter:blur(16px);border:1px solid #ffffff40;border-radius:30px;color:#eefaf5;padding:6px 9px;font-size:10px}"
+      "css": ".ds-tag{font-family:'Manrope Variable',sans-serif;font-size:12px;display:inline-block;background:#d5f970;color:#252d19;padding:6px 9px;border-radius:6px;font-size:10px;font-weight:650}"
     },
     {
       "name": "Video scrub timeline",
       "kind": "custom",
       "refersTo": "panel",
-      "description": "Video scrub timeline from the cinematic cascade.",
-      "html": "<section class=\"ds-timeline\"><div class=\"ds-heading\"><span>Preview timeline</span><span>0:15 / 1:00</span></div><div class=\"ds-track\"><div class=\"ds-ruler\"></div><div class=\"ds-clip\">creator-footage.mp4</div><input type=\"range\" aria-label=\"Seek video\" min=\"0\" max=\"60\" step=\"0.05\" value=\"15\"><i class=\"ds-playhead\"></i></div></section>",
-      "css": ".ds-timeline{font-family:\"Manrope Variable\",sans-serif;padding:14px;background:#091f2460;border:1px solid #ffffff20;border-radius:15px;color:#c5d6d4}.ds-heading{display:flex;justify-content:space-between;font-size:10px;font-variant-numeric:tabular-nums;margin-bottom:12px}.ds-track{height:67px;padding-top:20px;position:relative;overflow:hidden}.ds-ruler{position:absolute;top:0;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,#96b7b7 0,#96b7b7 1px,transparent 1px,transparent 24px)}.ds-clip{height:38px;display:flex;align-items:center;padding:0 12px;background:#3a6e66;border:1px solid #9ed6c5;border-radius:7px;color:#edf9f4;font-size:10px}.ds-track input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize;margin:0}.ds-track:focus-within{outline:2px solid #bce8d8;outline-offset:-2px}.ds-playhead{position:absolute;left:25%;top:0;bottom:0;width:1px;background:#bce8d8;pointer-events:none}.ds-playhead:before{content:\"\";position:absolute;top:0;left:-4px;width:9px;height:9px;background:#bce8d8;border-radius:2px}"
+      "description": "Native range scrubber styled as a lavender clip with lime playhead; application binds it to video time.",
+      "html": "<section class=\"ds-timeline\"><div class=\"ds-timeline-heading\"><span>Preview timeline</span><span>0:15 / 1:00</span></div><div class=\"ds-track\"><div class=\"ds-ruler\"></div><div class=\"ds-clip\">creator-footage.mp4</div><input aria-label=\"Seek video\" type=\"range\" min=\"0\" max=\"60\" step=\"0.05\" value=\"15\"><i class=\"ds-playhead\"></i></div></section>",
+      "css": ".ds-timeline{font-family:\"Manrope Variable\",sans-serif;background:#141519;color:#aeb0bd;border:1px solid #353740;border-radius:12px;padding:16px}.ds-timeline-heading{display:flex;justify-content:space-between;font-size:10px;font-variant-numeric:tabular-nums;margin-bottom:12px}.ds-track{position:relative;height:67px;padding-top:20px;overflow:hidden}.ds-ruler{position:absolute;top:0;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,#626571 0,#626571 1px,transparent 1px,transparent 24px);opacity:.65}.ds-clip{height:38px;background:#48425d;border:1px solid #aaa0d2;color:#ece7ff;border-radius:6px;display:flex;align-items:center;padding:0 12px;font-size:10px}.ds-track input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.ds-track:focus-within{outline:2px solid var(--blue,#d5f970);outline-offset:-2px}.ds-playhead{position:absolute;left:25%;top:0;bottom:0;width:1px;background:var(--blue,#d5f970);pointer-events:none}.ds-playhead:before{content:\"\";position:absolute;top:0;left:-4px;width:9px;height:9px;background:var(--blue,#d5f970);border-radius:2px}"
     }
   ],
   "narrative": {
-    "northStar": "Cinematic Glass Studio",
-    "overview": "Cutroom uses a cinematic dark teal environment with translucent glass panels, pale mint actions, and restrained white typography. The user-supplied local screenshot is the primary visual authority for this revision. Soft edges, fine luminous borders, and low-saturation media replace the previous campaign-like graphics.\n\nArchivo Variable supplies the lighter, tightly tracked display voice; Manrope Variable carries functional text. The final cascade is `src/style.css`, `src/studio.css`, `src/motion.css`, then `src/cinematic.css`. A licensed sample portrait supplies atmosphere until actual footage takes its place; it is labeled as a sample, not customer work.",
+    "northStar": "Creator Programme",
+    "overview": "Cutroom pairs graphite working surfaces with lime actions and lavender graphic accents. Rounded panels and controls make the workspace approachable; heavy, tightly tracked Archivo headlines supply the expressive voice.\n\nManrope carries functional text. Tilted typographic posters add energy to the empty upload state, while real footage replaces the decoration during editing. This record describes the effective cascade of `src/style.css`, `src/studio.css`, and `src/motion.css` in that order, with fonts imported in `src/main.jsx`.",
     "keyCharacteristics": [
-      "Dark teal environment and translucent glass regions.",
-      "Pale mint pill actions and luminous fine borders.",
-      "Muted portrait media with real footage replacement.",
-      "Self-hosted Archivo display and Manrope interface."
+      "Graphite panels with quiet structural borders.",
+      "Lime actions, selection, and progress.",
+      "Lavender graphic accents and layered typography.",
+      "Archivo display paired with Manrope controls."
     ],
     "rules": [
       {
-        "name": "The Soft Mint Rule",
-        "body": "Use pale mint for actions, focus, playhead, and current progress, supported by labels and control shapes.",
+        "name": "The Action Lime Rule",
+        "body": "Use lime for primary actions, selected controls, and current progress; retain labels and shapes alongside color.",
         "section": "colors"
       },
       {
         "name": "The Two Voices Rule",
-        "body": "Use Archivo for display and Manrope for functional text; preserve the lighter cinematic weights.",
+        "body": "Use Archivo for expressive display text and Manrope for functional interface text.",
         "section": "typography"
       },
       {
-        "name": "The Glass Boundary Rule",
-        "body": "Separate working regions with translucent fill, fine luminous borders, and backdrop blur rather than hard shadows.",
+        "name": "The Working Surface Rule",
+        "body": "Keep working panels flat; reserve soft shadow and rotation for graphic collage elements.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do keep the dark teal and pale mint contrast consistent.",
-      "Do retain visible focus and non-color state labels.",
-      "Do preserve real footage proportions in preview.",
-      "Do identify illustrative media as sample content.",
-      "Do respect reduced-motion and reduced-transparency preferences."
+      "Do use lime consistently for actionable and selected states.",
+      "Do preserve visible keyboard focus and non-color state labels.",
+      "Do keep footage contained without cropping its proportions.",
+      "Do distinguish expressive Archivo from functional Manrope.",
+      "Do retain rounded panels, circular radio indicators, and switch silhouettes."
     ],
     "donts": [
-      "Don't inherit superseded bright blue, lime, lavender, or white campaign styles.",
-      "Don't treat small metadata sizes as a general legibility standard.",
-      "Don't present the portrait as customer footage or AI-generated artwork.",
-      "Don't interpret the activity sweep as measured completion progress."
+      "Don't inherit the superseded white-and-blue styling from the base stylesheet.",
+      "Don't turn tiny decorative captions or metadata into a minimum type standard.",
+      "Don't add collage shadows or rotation to ordinary form controls.",
+      "Don't make the current page composition mandatory for every future surface."
     ]
   }
 }
